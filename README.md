@@ -67,7 +67,7 @@ flowchart TD
     F -- 2 --> H1[["contestadora.escucharMensaje"]]
     H1 --> C
 
-    F -- 3 --> I1[["contestadora.escucharMensajes"]]
+    F -- 3 --> I1[["Se escuchan todos los mensajes, es decir se muestran los mensajes y la cantidad de mensajes escuchados."]]
     I1 --> C
 
     F -- 4 --> J["continuar = false"]
