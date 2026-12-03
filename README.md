@@ -46,6 +46,18 @@ Lo que hace es guardar mensajes en ella, "leerlos" (es decir mostrarlos) en el o
 
 </details>
 
+### Cómo funciona
+
+## Flujo del programa
+
+```mermaid
+flowchart TD
+    A(["CONTESTADORA"]) --> B{"Menú principal"}
+    B -- "1 · 1. Agregar mensaje" --> C["Ingrese mensaje"] --> D["Se guarda el mensaje"]
+    D -- "2. Revisar mensaje reciente" -- E["Se muestra el mensaje mas reciente si hay un mensaje sin escuchar"]
+    D --> F["Se muestra un mensaje que hay no hay mensajes sin  sin escuchar"]
+    
+```
 
 ## COMPILACIÓN Y EJECUCIÓN 
 
