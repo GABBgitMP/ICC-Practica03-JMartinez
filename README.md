@@ -61,10 +61,10 @@ flowchart TD
 
     F -- 1 --> G1[/"Leer contenido del mensaje"/]
     G1 --> G2["Crear Mensaje<br>escuchado = false"]
-    G2 --> G3[["contestadora.agregarMensaje"]]
+    G2 --> G3[["Se agraga un mensaje a la contestadora"]]
     G3 --> C
 
-    F -- 2 --> H1[["contestadora.escucharMensaje"]]
+    F -- 2 --> H1[["Se escucha el mensaje mas reciente, es decir se muestra el ultimo mensaje agragado a la contestadora"]]
     H1 --> C
 
     F -- 3 --> I1[["Se escuchan todos los mensajes, es decir se muestran los mensajes y la cantidad de mensajes escuchados."]]
