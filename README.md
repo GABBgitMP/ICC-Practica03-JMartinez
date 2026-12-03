@@ -52,11 +52,29 @@ Lo que hace es guardar mensajes en ella, "leerlos" (es decir mostrarlos) en el o
 
 ```mermaid
 flowchart TD
-    A(["CONTESTADORA"]) --> B{"Menú principal"}
-    B -- "1 · 1. Agregar mensaje" --> C["Ingrese mensaje"] --> D["Se guarda el mensaje"]
-    D -- "2. Revisar mensaje reciente" -- E["Se muestra el mensaje mas reciente si hay un mensaje sin escuchar"]
-    D --> F["Se muestra un mensaje que hay no hay mensajes sin  sin escuchar"]
-    
+    A([Inicio]) --> B["Crear UNA sola Contestadora<br>(arreglo de Mensaje)"]
+    B --> C{"¿continuar es true?"}
+    C -- No --> Z([Fin])
+    C -- Sí --> D["Mostrar menú<br>1. Agregar mensaje<br>2. Revisar mensaje reciente<br>3. Revisar mensajes<br>4. Salir"]
+    D --> E[/"Leer opción"/]
+    E --> F{"¿Qué opción?"}
+
+    F -- 1 --> G1[/"Leer contenido del mensaje"/]
+    G1 --> G2["Crear Mensaje<br>escuchado = false"]
+    G2 --> G3[["contestadora.agregarMensaje"]]
+    G3 --> C
+
+    F -- 2 --> H1[["contestadora.escucharMensaje"]]
+    H1 --> C
+
+    F -- 3 --> I1[["contestadora.escucharMensajes"]]
+    I1 --> C
+
+    F -- 4 --> J["continuar = false"]
+    J --> C
+
+    F -- Otra --> K["Opción inválida"]
+    K --> C
 ```
 
 ## COMPILACIÓN Y EJECUCIÓN 
