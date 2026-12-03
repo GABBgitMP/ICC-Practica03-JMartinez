@@ -29,7 +29,7 @@ Lo que hace es guardar mensajes en ella, "leerlos" (es decir mostrarlos) en el o
 │       └── src/
 │           └── icc/
 |               ├── Mensaje.java
-│               └── Contestadora.java
+│               └── Contestadora.java  # Programa principal
 └── README.md
 ```
 - El código está documentado con formato Javadoc y correctamente indentado
