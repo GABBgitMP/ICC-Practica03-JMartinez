@@ -84,9 +84,19 @@ Abre la terminal y escribe ` cd JMartinez/practica03/src/icc/`
 
 Luego ya en ese directorio escribe en la terminal:
 
-```
+> [!IMPORTANT]
+> Ejecuta los comandos desde la **raíz del repositorio** y verifica que tienes Java 16 o superior con `java -version`.
+
+**1. Compilar**
+
+```bash
 javac Mensaje.java
 javac Contestadora.java 
-java Contestadora
 ```
+**2. Ejecutar**
+
+```bash
+java Contestadora.java 
+```
+
 Luego ya corre el programa. Por ultimo prueba el programa!
