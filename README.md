@@ -4,6 +4,7 @@
 - FECHA DE ENTREGA: 7 de Diciembre de 2026 
 - AYUDANTE DE LABORATORIO: Rosa Victoria Villa Padilla
 - PROFESOR: Salvador López Mendoza
+- INSTITUCION: Universidad Nacional Autonoma de Mexico 
 
 ## OBJETIVO 
 
