@@ -33,6 +33,20 @@ Lo que hace es guardar mensajes en ella, "leerlos" (es decir mostrarlos) en el o
 ```
 - El código está documentado con formato Javadoc y correctamente indentado
 
+<details>
+<summary><b>Requisitos</b></summary>
+
+<br/>
+
+| Requisito | Detalle |
+|:---|:---|
+| Java | JDK 16 o superior |
+| Terminal | Cualquier consola de comandos |
+| Sistema operativo | Cualquiera compatible con Java |
+
+</details>
+
+
 ## COMPILACIÓN Y EJECUCIÓN 
 
 Descarga todo el directorio a partir de `JMartinez`
